@@ -1,0 +1,46 @@
+{
+  "_comment": "S.T.A.S.I.S. User Configuration \u2014 edit this file to customize your setup.",
+  "user": {
+    "name": null,
+    "twitch_username": null,
+    "preferred_tone": "sarcastic"
+  },
+  "ai": {
+    "model": "mistral",
+    "ollama_url": "http://localhost:11434"
+  },
+  "apps": {
+    "_comment": "Set to null to use auto-detection, or provide a full path string.",
+    "chrome": null,
+    "discord": null,
+    "steam": null,
+    "obs": null,
+    "spotify": null,
+    "vscode": null
+  },
+  "stream": {
+    "default_game": "siege",
+    "open_twitch_dashboard": true,
+    "launch_obs_on_stream": false,
+    "stagger_delay_seconds": 1.5
+  },
+  "voice": {
+    "enabled": false,
+    "tts_speaker": "Ana Florence",
+    "tts_language": "en",
+    "stt_timeout_seconds": 6
+  },
+  "games": {
+    "_comment": "Add games here: 'display_name': 'steam_app_id'",
+    "Rainbow Six Siege": "359550",
+    "CS2": "730",
+    "Apex Legends": "1172470"
+  },
+  "vision": {
+    "_comment": "Set api_key here OR use ANTHROPIC_API_KEY environment variable",
+    "api_key": null,
+    "watch_mode_on_startup": false,
+    "watch_interval_seconds": 8,
+    "change_threshold": 0.15
+  }
+}

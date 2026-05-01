@@ -1,0 +1,19 @@
+# S.T.A.S.I.S. Python Requirements
+# ----------------------------------
+# Core (always required)
+requests>=2.31.0
+ttkbootstrap>=1.10.1
+
+# Voice — comment out if not using voice features
+# TTS (large download ~1.8GB for XTTS v2)
+# TTS>=0.22.0
+# torch>=2.0.0          # CPU version. For GPU: see pytorch.org
+# torchaudio>=2.0.0
+# SpeechRecognition>=3.10.0
+# pyaudio>=0.2.13       # Microphone access (may need: pip install pipwin && pipwin install pyaudio)
+# pygame>=2.5.0         # Audio playback
+
+# Future / optional
+# chromadb>=0.4.0       # Vector memory (for semantic search)
+# sentence-transformers>=2.2.0  # Local embeddings
+# faster-whisper>=0.9.0         # Better offline STT
